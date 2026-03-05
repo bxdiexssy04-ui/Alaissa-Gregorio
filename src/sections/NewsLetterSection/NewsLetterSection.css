@@ -1,0 +1,152 @@
+.newsletter-section {
+  background-color: #f8f9fa; /* Light background */
+  padding: 80px 15px; /* Ample padding top/bottom */
+  text-align: center;
+  position: relative;
+  overflow: hidden; /* Ensures no content spills out */
+  margin: 40px auto; /* Margin for spacing with other sections */
+  max-width: 1280px; /* Aligns with global container width */
+  border-radius: 15px; /* More rounded corners */
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1); /* Deeper, softer shadow */
+
+  /* Optional: Background image for more appeal */
+  background-image: url('https://media.istockphoto.com/id/1402360271/vector/seamless-pattern-with-a-collage-of-newspaper-or-magazine-clippings.jpg?s=612x612&w=0&k=20&c=GEGdqIvAipMBTeU3XQR6lHMCdonVWa1U13i05iUMrMw='); /* Replace with your image */
+  background-size: cover;
+  background-position: center;
+  color: #fff; /* White text color if using a dark background image */
+}
+
+/* Optional: Overlay if using a background image to improve text readability */
+.newsletter-section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.55); /* Darker semi-transparent overlay */
+  z-index: 1; /* Ensures overlay is behind text but above background */
+  border-radius: 15px; /* Match section border-radius */
+}
+
+.newsletter-content {
+  position: relative; /* Brings content above the overlay */
+  z-index: 2;
+  max-width: 700px; /* Wider content area */
+  margin: 0 auto;
+}
+
+.newsletter-section h3 {
+  font-size: 2.8em; /* Larger, more impactful heading */
+  margin-bottom: 25px;
+  color: #fff;
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.8); /* Stronger text shadow */
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.newsletter-section p {
+  font-size: 1.15em; /* Slightly larger paragraph */
+  margin-bottom: 40px;
+  color: #e0e0e0; /* Softer white */
+  line-height: 1.7;
+}
+
+.newsletter-form {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px; /* Increased space between input and button */
+  margin-bottom: 50px; /* More space above social links */
+}
+
+.newsletter-form input[type="email"] {
+  padding: 14px 22px; /* Larger padding */
+  border: 1px solid #ced4da;
+  border-radius: 8px; /* Slightly rounded for input */
+  width: 70%;
+  max-width: 400px;
+  font-size: 1.05em;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  background-color: rgba(255, 255, 255, 0.9); /* Slightly transparent background */
+  color: #333;
+}
+
+.newsletter-form input[type="email"]::placeholder {
+  color: #999;
+}
+
+.newsletter-form input[type="email"]:focus {
+  border-color: #ff6f61; /* Primary brand color on focus */
+  box-shadow: 0 0 0 0.2rem rgba(255, 111, 97, 0.35); /* Glow effect */
+  outline: none;
+  background-color: white;
+}
+
+.newsletter-form .button {
+  padding: 14px 30px; /* Match input padding for vertical alignment */
+  background-color: #ff6f61; /* Primary brand color */
+  color: white;
+  font-weight: 600;
+  border-radius: 8px; /* Rounded button corners */
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.newsletter-form .button:hover {
+  background-color: #e65c50;
+  transform: translateY(-2px); /* Slight lift effect */
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+.social-media-links {
+  display: flex;
+  justify-content: center;
+  gap: 25px; /* More space between social icons */
+}
+
+.social-media-links a {
+  color: #fff;
+  font-size: 2.2em; /* Larger icons */
+  text-decoration: none;
+  transition: color 0.3s ease, transform 0.3s ease;
+  padding: 8px; /* Larger clickable area */
+}
+
+.social-media-links a:hover {
+  color: #ff6f61; /* Primary brand color on hover */
+  transform: translateY(-5px) scale(1.1); /* More pronounced lift and slight zoom */
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .newsletter-section {
+    padding: 60px 15px;
+    margin: 30px 15px;
+  }
+  .newsletter-section h3 {
+    font-size: 2.2em;
+  }
+  .newsletter-section p {
+    font-size: 1em;
+  }
+  .newsletter-form {
+    flex-direction: column; /* Stack input and button */
+    gap: 10px;
+  }
+  .newsletter-form input[type="email"] {
+    width: 90%;
+    max-width: unset; /* Remove max-width on small screens */
+  }
+  .newsletter-form .button {
+    width: 90%;
+    max-width: unset;
+  }
+  .social-media-links {
+    gap: 15px;
+  }
+  .social-media-links a {
+    font-size: 1.8em;
+  }
+}

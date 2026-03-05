@@ -1,0 +1,68 @@
+.deal-of-the-week-section {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  padding: 60px 15px;
+  background-color: #f0f8ff; /* Light blue background */
+  border-radius: 8px;
+  max-width: 1200px;
+  margin: 40px auto;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.deal-content {
+  flex: 1;
+  min-width: 300px;
+  text-align: left;
+  padding: 20px;
+}
+
+.deal-title {
+  font-size: 2.5em;
+  color: #007bff;
+  margin-bottom: 15px;
+  line-height: 1.2;
+}
+
+.deal-description {
+  font-size: 1.1em;
+  color: #555;
+  margin-bottom: 25px;
+  line-height: 1.6;
+}
+
+.deal-image-placeholder {
+  flex: 1;
+  min-width: 300px;
+  height: 300px;
+  background-color: #e9ecef; /* Placeholder color */
+  border-radius: 8px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.5em;
+  color: #6c757d;
+  background-image: url('https://media.istockphoto.com/id/511367890/photo/deal-of-the-week-sign-on-price-tag.jpg?s=612x612&w=0&k=20&c=bTX0HK0zrgBftHF-SJyNtqk2yFIez8k2iTxwYVZ6qNI='); /* Replace with actual image */
+  background-size: cover;
+  background-position: center;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .deal-of-the-week-section {
+    flex-direction: column;
+    text-align: center;
+  }
+  .deal-content {
+    text-align: center;
+  }
+  .deal-title {
+    font-size: 2em;
+  }
+  .deal-image-placeholder {
+    width: 100%;
+    max-width: 400px;
+  }
+}

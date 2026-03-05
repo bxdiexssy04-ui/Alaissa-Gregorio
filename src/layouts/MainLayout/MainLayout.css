@@ -1,0 +1,21 @@
+/* src/layouts/MainLayout/MainLayout.css */
+
+/* Main app layout container - defines the overall structure */
+.app-layout {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh; /* Ensures layout takes full screen height even with little content */
+  background-color: #f8f9fa; /* Light neutral background for the whole app */
+  margin: 0;
+  padding: 0;
+}
+
+/* Main content area - pushes footer to bottom of screen */
+.main-content {
+  flex-grow: 1; /* Takes up all available space between header and footer */
+  padding: 2rem 1.5rem; /* Adds spacing inside the main content (adjust as needed) */
+  width: 100%;
+  max-width: 1440px; /* Limits width on large screens for better readability */
+  margin: 0 auto; /* Centers content horizontally */
+  box-sizing: border-box;
+}

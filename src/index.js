@@ -1,17 +1,16 @@
 import React from 'react';
 import ReactDOM from 'react-dom/client';
-import './index.css';
-import App from './App';
-import reportWebVitals from './reportWebVitals';
+import './index.css'; // Global CSS
+import App from './App'; // <--- IDAGDAG MO ITO! Ito ang ini-import mo ang main App component
 
+// Ito ang nagco-connect ng React app sa DOM (ang iyong HTML)
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
   <React.StrictMode>
-    <App />
+    <App /> {/* <--- IDAGDAG MO ITO! Dito mo ire-render ang App component */}
   </React.StrictMode>
 );
 
-// If you want to start measuring performance in your app, pass a function
-// to log results (for example: reportWebVitals(console.log))
-// or send to an analytics endpoint. Learn more: https://bit.ly/CRA-vitals
-reportWebVitals();
+// Optional: reportWebVitals. Maaari mong iwanan ito kung default ng create-react-app.
+// import reportWebVitals from './reportWebVitals';
+// reportWebVitals();

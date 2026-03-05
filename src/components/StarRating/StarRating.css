@@ -1,0 +1,17 @@
+.star-rating {
+  display: flex;
+  align-items: center;
+  font-size: 1.1em;
+  color: #f8ce0b; /* Golden color for filled stars */
+  margin-bottom: 5px;
+}
+
+.star.empty {
+  color: #ccc; /* Grey for empty stars */
+}
+
+.reviews-count {
+  font-size: 0.8em;
+  color: #666;
+  margin-left: 5px;
+}

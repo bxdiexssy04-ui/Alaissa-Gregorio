@@ -1,0 +1,104 @@
+/* src/layouts/Footer/Footer.css */
+
+/* Main footer container */
+.main-footer {
+  background-color: #000; /* Dark background for contrast */
+  color: #fff; /* White text for readability */
+  padding: 3rem 1.5rem;
+  margin-top: 4rem;
+}
+
+/* Footer content wrapper (aligns columns) */
+.footer-content {
+  max-width: 1440px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* 4 columns as in your JSX */
+  gap: 2rem;
+}
+
+/* Individual footer columns */
+.footer-column {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+/* Column headings */
+.footer-column h4 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 0.5rem;
+}
+
+/* List items */
+.footer-column ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+}
+
+.footer-column ul li {
+  font-size: 0.9rem;
+  color: #ccc; /* Lighter gray for subtext */
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.footer-column ul li:hover {
+  color: #fff; /* Brighten on hover */
+}
+
+/* Social media icons (add styles here if you add icons) */
+.social-icons {
+  display: flex;
+  gap: 1rem;
+  font-size: 1.2rem;
+}
+
+.social-icons span {
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.social-icons span:hover {
+  color: #007bff; /* Accent color on hover */
+}
+
+/* Newsletter input section */
+.newsletter-input {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+.newsletter-input input {
+  padding: 0.7rem;
+  flex: 1;
+  border: none;
+  outline: none;
+  font-size: 0.9rem;
+}
+
+.newsletter-input button {
+  padding: 0.7rem 1.2rem;
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+/* Copyright section (add if you include it later) */
+.copyright {
+  max-width: 1440px;
+  margin: 2rem auto 0;
+  padding-top: 1.5rem;
+  border-top: 1px solid #333;
+  text-align: center;
+  font-size: 0.8rem;
+  color: #ccc;
+}

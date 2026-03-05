@@ -1,0 +1,50 @@
+/* src/sections/HeroSection/HeroSection.css */
+
+/* Full-width hero container with your image as background */
+.hero-section {
+  width: 100%;
+  min-height: 85vh; /* Covers most of the screen height */
+  background-image: url("https://i.pinimg.com/736x/16/6a/d2/166ad2234a26d4dbf324d57a62ec3f78.jpg"); /* YOUR IMAGE LINK HERE */
+  background-size: cover; /* Fills the entire section without distortion */
+  background-position: center; /* Centers the image’s focal point */
+  background-repeat: no-repeat; /* No tiling */
+  display: flex;
+  align-items: center; /* Vertically centers text */
+  padding: 2rem 1.5rem;
+  box-sizing: border-box;
+}
+
+/* Text content (stands out over the background) */
+.hero-text {
+  max-width: 550px;
+  color: #0d0307; /* White text for contrast */
+  text-shadow: 0 2px 4px rgba(0,0,0,0.6); /* Makes text easier to read */
+}
+
+.hero-tagline {
+  font-size: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  margin-bottom: 0.8rem;
+}
+
+.hero-title {
+  font-size: 3rem;
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: 1.8rem;
+}
+
+.hero-cta {
+  padding: 1rem 2.5rem;
+  background-color: #000;
+  color: #fff;
+  border: none;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.hero-cta:hover {
+  background-color: #333;
+}
